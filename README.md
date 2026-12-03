@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0416-partition-equal-subset-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0560-subarray-sum-equals-k) |
+| [0931-minimum-falling-path-sum](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0931-minimum-falling-path-sum) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/aru-codess/Leetcode-Submissions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Dynamic Programming
 |  |
@@ -29,10 +30,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0416-partition-equal-subset-sum) |
+| [0931-minimum-falling-path-sum](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0931-minimum-falling-path-sum) |
 ## Matrix
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0063-unique-paths-ii) |
+| [0931-minimum-falling-path-sum](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0931-minimum-falling-path-sum) |
 ## Math
 |  |
 | ------- |
