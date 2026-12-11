@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0013-roman-to-integer) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aru-codess/Leetcode-Submissions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aru-codess/Leetcode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Linked List
 |  |
@@ -149,4 +150,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0203-remove-linked-list-elements) |
+## Stack
+|  |
+| ------- |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aru-codess/Leetcode-Submissions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aru-codess/Leetcode-Submissions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 <!---LeetCode Topics End-->
