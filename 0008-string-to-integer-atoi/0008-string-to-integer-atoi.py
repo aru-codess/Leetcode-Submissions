@@ -6,7 +6,7 @@ class Solution:
 
         if s and s[0] not in valid_chars: return 0
 
-        # res = ''//
+        # res = ''
         res = 0
 
         i = 0
@@ -28,9 +28,10 @@ class Solution:
         while i < n:
             if s[i] not in valid_chars2: break
             res = res * 10 + (ord(s[i]) - ord('0'))
+            # res += s[i]
             i += 1
 
-        # res = int(res) if res else 0
+        res = int(res) if res else 0
         if isNeg: res = -res
 
         if res > 2147483647: return 2147483647
