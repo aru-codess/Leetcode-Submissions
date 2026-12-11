@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0008-string-to-integer-atoi](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0013-roman-to-integer) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aru-codess/Leetcode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Linked List
