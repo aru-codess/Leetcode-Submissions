@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0013-roman-to-integer) |
 | [0062-unique-paths](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0268-missing-number) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0013-roman-to-integer) |
 | [0268-missing-number](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0560-subarray-sum-equals-k) |
 ## Two Pointers
@@ -136,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0013-roman-to-integer) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aru-codess/Leetcode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Linked List
 |  |
