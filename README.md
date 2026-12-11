@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0013-roman-to-integer) |
 | [0268-missing-number](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0560-subarray-sum-equals-k) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/aru-codess/Leetcode-Submissions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Two Pointers
 |  |
 | ------- |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/aru-codess/Leetcode-Submissions/tree/master/0013-roman-to-integer) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aru-codess/Leetcode-Submissions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/aru-codess/Leetcode-Submissions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aru-codess/Leetcode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Linked List
 |  |
@@ -158,4 +160,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aru-codess/Leetcode-Submissions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Counting
+|  |
+| ------- |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/aru-codess/Leetcode-Submissions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 <!---LeetCode Topics End-->
